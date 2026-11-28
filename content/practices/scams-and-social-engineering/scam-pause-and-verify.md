@@ -39,7 +39,7 @@ Scams don't beat your technology. They beat your *attention*. A scammer only nee
 2. **Don't use the contact info in the message.** Hang up, close the email, and reach the person or company on a number or app *you already have*: the back of your card, the official app, your saved contacts.
 3. **Never share one-time codes.** No legitimate caller asks you to read back a code you just received.
 4. **Never pay with gift cards, crypto, or wires** because someone told you to.
-5. **Hover before you click.** Check where a link actually leads, or type the website yourself.
+5. **Hover before you click.** Check where a link goes, or type the website yourself.
 6. **Talk about it.** Telling family or coworkers "I almost fell for this" makes it safe for others to ask.
 7. **Report it:** forward phishing texts to **7726** (SPAM), report fraud at **ReportFraud.ftc.gov**, and internet crime at **ic3.gov**.
 
