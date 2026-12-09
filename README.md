@@ -40,7 +40,7 @@ Every practice has a space, a light, and a level.
 A **practice card** is one thing to do, why it matters, the steps, and how to check it worked. Cards live in [`content/practices/`](content/practices/).
 
 - [SOC 2 readiness](content/tracks/soc2/index.md): what auditors look for.
-- [Discovery](content/tracks/discovery/index.md): the walk-through of a whole environment that I do with every client. You can run it yourself.
+- [Discovery](content/tracks/discovery/index.md): the walk-through of a whole environment used with every neon1 client. You can run it yourself.
 - [Teach kits](content/teach/index.md): workshops for parents, teachers, small offices, and seniors' groups.
 
 ## Reading it
