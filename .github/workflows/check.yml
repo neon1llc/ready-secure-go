@@ -1,5 +1,7 @@
 name: check
 
+# Every change keeps the repository sound: no leaked secrets, valid cards, working links, current
+# generated indexes and a site that builds
 on:
   push:
     branches: [main]

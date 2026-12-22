@@ -30,6 +30,7 @@ const cards = walk(join(root, "content/practices")).map((f) => ({
   ...matter(readFileSync(f, "utf8")).data,
   file: f,
 }))
+// A section's title, read from its index page
 const title = (dir) => matter(readFileSync(join(dir, "index.md"), "utf8")).data.title
 
 
