@@ -33,9 +33,9 @@ const cards = walk(join(root, "content/practices")).map((f) => ({
 const title = (dir) => matter(readFileSync(join(dir, "index.md"), "utf8")).data.title
 
 
-// Escapes dollar signs so two prices on one line don't render as math
+// Escapes dollar signs so two prices on one line don't render as math, and backslashes so one can't undo that
 function cell(text) {
-  return String(text ?? "").replace(/\$/g, "\\$")
+  return String(text ?? "").replace(/[\\$]/g, "\\$&")
 }
 
 
