@@ -4,8 +4,6 @@
 
 From [neon1](https://neon1.tech).
 
-**Status:** stable. Accuracy and source updates only, no new modules for now.
-
 ---
 
 ## Start where you are
@@ -27,7 +25,7 @@ Each space starts with five things to do first.
 
 Already in trouble? Go to the [playbooks](content/playbooks/index.md).
 
-This is guidance, not legal advice, an audit, or an attestation, and neon1 is not a CPA firm. Completing the SOC 2 track does not mean you will pass an audit. Only a licensed CPA firm can issue a SOC 2 report.
+This is guidance, not legal advice. Only a licensed CPA firm can issue a SOC 2 report.
 
 ## How it's organized
 
