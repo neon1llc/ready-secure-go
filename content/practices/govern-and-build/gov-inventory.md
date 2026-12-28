@@ -22,7 +22,7 @@ sources:
 
 ## Why this matters
 
-Every assessment I do starts here, because every other control depends on it. The laptop nobody patches is the one nobody remembered. The forgotten free trial still has your customer list.
+Every neon1 assessment starts here, because every other control depends on it. The laptop nobody patches is the one nobody remembered. The forgotten free trial still has your customer list.
 
 ## Do it
 

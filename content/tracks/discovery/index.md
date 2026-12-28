@@ -3,7 +3,7 @@ title: Discovery
 description: "Walk through your whole setup the way a security professional would: every Light, every door, every account."
 ---
 
-With every client, even on something small, I look at their *entire* security setup: accounts, devices, networks, cameras, the front door, the people, and the vendors. Problems hide in the gaps between "IT stuff" and "office stuff". It works for a household, a classroom, a nonprofit, or a company. Skip questions that don't apply.
+With every client, even on something small, neon1 looks at their *entire* security setup: accounts, devices, networks, cameras, the front door, the people, and the vendors. Problems hide in the gaps between "IT stuff" and "office stuff". It works for a household, a classroom, a nonprofit, or a company. Skip questions that don't apply.
 
 ## How to run it
 

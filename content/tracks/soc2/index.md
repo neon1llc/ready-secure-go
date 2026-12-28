@@ -3,7 +3,7 @@ title: SOC 2 readiness
 description: "What SOC 2 is, what auditors look for, and how a small or growing company gets ready."
 ---
 
-If you sell software or services to other businesses, a customer will eventually ask: *"Do you have a SOC 2 report?"* This track is the readiness work I do with companies.
+If you sell software or services to other businesses, a customer will eventually ask: *"Do you have a SOC 2 report?"* This track is the readiness work neon1 does with companies.
 
 ## The path
 

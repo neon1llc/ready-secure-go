@@ -3,7 +3,7 @@ title: Teach it
 description: "Workshop kits for parents, teachers, small offices, and seniors' groups."
 ---
 
-These are sessions I've run for schools, families, offices, and community groups, written so anyone comfortable in front of a room can run them.
+These are sessions neon1 has run for schools, families, offices, and community groups, written so anyone comfortable in front of a room can run them.
 
 ## Kits
 
