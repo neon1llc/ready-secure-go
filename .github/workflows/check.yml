@@ -15,12 +15,14 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     permissions:
       contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
       - uses: actions/setup-go@4dc6199c7b1a012772edbd06daecab0f50c9053c # v6.1.0
         with:
           go-version: 1.27.1
@@ -36,6 +38,10 @@ jobs:
           cache-dependency-path: site/package-lock.json
       - name: Install site dependencies
         run: npm ci
+        working-directory: site
+      # A known serious flaw in anything the site build ships stops the change
+      - name: Audit dependencies
+        run: npm audit --omit=dev --audit-level=high
         working-directory: site
       - name: Lint practice cards
         run: node tools/lint-cards.mjs

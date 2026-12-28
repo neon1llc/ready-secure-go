@@ -1,0 +1,25 @@
+# Dependabot: keeps the workflow actions and the site build current, one grouped pull request a month
+# for each. A new version waits a week before it is proposed, long enough for a bad release to be pulled.
+# Security updates never wait
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown: { default-days: 7 }
+    groups:
+      actions:
+        patterns: ["*"]
+  - package-ecosystem: npm
+    directory: /site
+    schedule:
+      interval: monthly
+    cooldown: { default-days: 7 }
+    groups:
+      site:
+        patterns: ["*"]
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: [version-update:semver-major]
