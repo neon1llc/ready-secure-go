@@ -1,0 +1,12 @@
+{
+  "ignore": [
+    "site/quartz/",
+    "site/quartz.config.ts",
+    "site/quartz.layout.ts"
+  ],
+  "baseline": {
+    "CSS-01": 5,
+    "GHA-08": 1,
+    "MD-02": 5
+  }
+}

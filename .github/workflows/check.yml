@@ -1,3 +1,5 @@
+# .github/workflows/check.yml - Checks every change before it can merge.
+
 name: check
 
 # Every change keeps the repository sound: no leaked secrets, valid cards, working links, current
