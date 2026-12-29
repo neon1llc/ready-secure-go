@@ -10,7 +10,7 @@ cost: free
 tags: [voice-cloning, grandparent-scam, deepfake]
 maps:
   nist_csf: [PR.AT-01]
-  attack: [T1656]
+  attack: [T1684.001]
 sources:
   - title: FTC, Scammers use AI to enhance their family emergency schemes
     url: https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes
@@ -38,7 +38,7 @@ A few seconds of audio from a social media video is enough to clone a voice. "Fa
 > Ask a family member, out of the blue, "what's our word?" They know it.
 
 > [!danger] Attacker's-eye view
-> Impersonation (MITRE ATT&CK T1656) keeps getting cheaper and more convincing. A clone can't know a shared secret unless it leaks.
+> Impersonation (MITRE ATT&CK T1684.001) keeps getting cheaper and more convincing. A clone can't know a shared secret unless it leaks.
 
 ## Go further
 

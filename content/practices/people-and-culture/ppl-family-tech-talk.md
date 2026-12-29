@@ -10,7 +10,7 @@ cost: free
 tags: [kids, teens, parents, online-safety, sextortion]
 maps:
   nist_csf: [PR.AT-01]
-  attack: [T1566, T1656]
+  attack: [T1566, T1684.001]
 sources:
   - title: FBI, Sextortion, a growing threat targeting minors
     url: https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-scams-and-crimes/sextortion
