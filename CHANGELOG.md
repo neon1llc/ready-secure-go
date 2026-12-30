@@ -2,6 +2,11 @@
 
 Ready, Secure, Go releases use `v0.MINOR.PATCH` until the first complete release, v1.0.0, following neon1's [versioning standard](https://neon1.tech/knowledge/standards/versioning/). Each version below has an annotated tag on the commit it names. The release workflow adds missing tags and never moves one.
 
+## Unreleased
+
+### Changed
+- `LICENSE` is the exact license text, and `NOTICE` says what each license covers. No terms changed. Names and logos, and security reports, follow neon1's [shared pages](https://github.com/neon1llc/.github).
+
 ## v0.1.8 - 2026-11-20
 
 ### Changed
