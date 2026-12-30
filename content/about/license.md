@@ -8,7 +8,7 @@ Print it, teach from it, translate it, put it on your school's website.
   1. **Credit it**, for example: *"Based on Ready, Secure, Go by neon1 (neon1.tech), CC BY-SA 4.0."*
   2. **Share alike.** If you publish a changed version, use the same license.
 - **Code** (the site and tools) is MIT.
-- **The Ready, Secure, Go and neon1 names and the neon1 logo** aren't part of either license. You can hand out unmodified pages as they are. If you change the material, drop the logo and say it's adapted. Details are in `TRADEMARK.md` in the repository.
+- **The Ready, Secure, Go and neon1 names and the neon1 logo** aren't part of either license. You can hand out unmodified pages as they are. If you change the material, drop the logo and say it's adapted. Details are on neon1's [trademark page](https://github.com/neon1llc/.github/blob/main/TRADEMARK.md).
 
 ## Other people's work
 
