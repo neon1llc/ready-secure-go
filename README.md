@@ -44,7 +44,7 @@ A **practice card** is one thing to do, why it matters, the steps, and how to ch
 ## Reading it
 
 - **On GitHub:** browse `content/`. Everything is plain Markdown.
-- **As a site:** search, a graph view, dark mode, and print-friendly pages.
+- **As a site:** search, a graph view, dark mode, and print-friendly pages. Needs Node.js 22 or later.
 
   ```
   cd site
